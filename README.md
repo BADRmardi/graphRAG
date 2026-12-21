@@ -3,7 +3,7 @@
 A Streamlit application that extract graph data (entities and relationships) from text input using LangChain and OpenAI's GPT models, and generates interactive graphs.
 ![CleanShot 2025-05-28 at 13 11 46](https://github.com/user-attachments/assets/4fef9158-8dd8-432d-bb8a-b53953a82c6c)
 
-👉 This repo is part of my project tutorial on Youtube:
+Credits: the original code (app.py, generate_knowledge_graph.py) was written by Thu (MIT License, see LICENSE) for the YouTube tutorial below. I added a web presentation interface (app.html). Original tutorial:
 [![](https://img.youtube.com/vi/O-T_6KOXML4/0.jpg)](https://www.youtube.com/watch?v=O-T_6KOXML4)
 
 ## Features
